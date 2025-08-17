@@ -1,0 +1,30 @@
+{
+  "name": "dapcut",
+  "version": "1.0.0",
+  "description": "DapCut - Professional Video Editing Application",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:mobile": "cd apps/mobile && npm start",
+    "dev:desktop": "cd apps/desktop && npm run electron:dev",
+    "build:mobile:ios": "cd apps/mobile && expo build:ios",
+    "build:mobile:android": "cd apps/mobile && expo build:android",
+    "build:desktop": "cd apps/desktop && npm run electron:pack",
+    "test": "jest",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "react-refresh": "^0.17.0"
+  }
+}
